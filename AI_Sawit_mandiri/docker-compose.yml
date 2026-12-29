@@ -1,0 +1,45 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ai-sawit-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+
+  web:
+    build: .
+    container_name: ai-sawit-web
+    ports:
+      - "8501:8501"
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+    volumes:
+      - ./knowledge:/app/knowledge
+      - ./data:/app/data
+      - ./index:/app/index
+      - ./reports:/app/reports
+    depends_on:
+      - ollama
+    restart: unless-stopped
+
+  api:
+    build: .
+    container_name: ai-sawit-api
+    command: ["uvicorn", "code.api:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+    volumes:
+      - ./knowledge:/app/knowledge
+      - ./data:/app/data
+      - ./index:/app/index
+      - ./reports:/app/reports
+    depends_on:
+      - ollama
+    restart: unless-stopped
+
+volumes:
+  ollama_data:

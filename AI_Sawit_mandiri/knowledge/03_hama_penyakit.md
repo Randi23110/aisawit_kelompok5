@@ -1,0 +1,9 @@
+# Hama dan Penyakit Utama Kelapa Sawit
+
+Penyakit busuk pangkal batang disebabkan jamur Ganoderma boninense. Gejalanya antara lain daun tombak menumpuk tidak membuka, tajuk menguning, dan muncul tubuh buah berbentuk kipas (basidiokarp) di pangkal batang. Pengendalian meliputi sanitasi dan pembongkaran tanaman terinfeksi, pembuatan parit isolasi, penggunaan jamur antagonis Trichoderma, dan pemilihan bibit toleran. Serangan cenderung meningkat pada blok yang lebih tua dan pada penanaman ulang di bekas tegakan terinfeksi.
+
+Hama kumbang tanduk (Oryctes rhinoceros) menyerang pucuk atau titik tumbuh tanaman kelapa sawit, terutama pada fase TBM dan area peremajaan, sehingga daun yang membuka tampak terpotong berbentuk kipas atau huruf V. Pengendalian kumbang tanduk dilakukan melalui sanitasi batang dan tumpukan bahan organik bekas tebangan yang menjadi tempat berkembang biak larva, pemasangan perangkap feromon agregasi, serta pengendalian hayati menggunakan jamur Metarhizium anisopliae dan virus Baculovirus oryctes.
+
+Hama ulat pemakan daun seperti ulat api (Setothosea asigna, Setora nitens) dan ulat kantong (Metisa plana, Mahasena corbetti) merusak helaian daun hingga tersisa lidi dan dapat menurunkan produksi TBS secara signifikan bila populasi melewati ambang kritis. Pengendalian dilakukan melalui pemantauan sensus hama berkala, penanaman tanaman inang predator (beneficial plants seperti Turnera subulata dan Antigonon leptopus), serta aplikasi biopestisida atau pengendalian terpadu sesuai rekomendasi agronom.
+
+Hama tikus (Rattus tiomanicus) menyerang bunga dan buah kelapa sawit serta titik tumbuh bibit muda di pembibitan maupun TBM. Pengendalian hama tikus dilakukan dengan menjaga kebersihan gawangan, mengembangkan predator alami burung hantu (Tyto alba) melalui penyediaan pagupon atau kotak sarang, serta penggunaan umpan sesuai ambang serangan dan standar keselamatan kebun.
